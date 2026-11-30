@@ -26,6 +26,12 @@ data:
   dynamic.yaml: |
     limit.maxIDLength:
       - value: 255
+    matching.numTaskqueueWritePartitions:
+      - value: 1
+        constraints:
+          namespace: packing
+          taskQueueName: packing-engine
+          taskType: Activity
 ---
 apiVersion: v1
 kind: ConfigMap
