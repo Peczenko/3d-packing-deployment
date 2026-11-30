@@ -12,7 +12,7 @@ images:
     newTag: 1.10.0
   - name: packing-frontend
     newName: ghcr.io/furby73/3d-packing-frontend
-    newTag: main-ef27889
+    newTag: main-3ab447a
 patches:
   - path: gateway.yaml
   - path: routes.yaml
